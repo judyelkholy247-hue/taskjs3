@@ -1,0 +1,105 @@
+               body {
+                   background-color: #fff7ec;
+               }
+               
+               h1,
+               h4 {
+                   font-family: 'Pacifico', cursive;
+               }
+               
+               h1 {
+                   font-size: 45px;
+                   text-align: center;
+                   margin-bottom: 10px;
+               }
+               
+               .back {
+                   position: relative;
+                   color: #000;
+                   font-weight: bold;
+               }
+               
+               .back span {
+                   position: relative;
+                   z-index: 1;
+               }
+               
+               .back span::before {
+                   content: "";
+                   position: absolute;
+                   left: 0;
+                   bottom: 4px;
+                   width: 100%;
+                   height: 40%;
+                   background-color: #ffb347;
+                   z-index: -1;
+               }
+               
+               .colorful-title span {
+                   font-weight: bold;
+                   margin: 0 3px;
+               }
+               
+               .green {
+                   color: #016d3b;
+               }
+               
+               .orange {
+                   color: #248829;
+               }
+               
+               .blue {
+                   color: #68a10c;
+               }
+               
+               .pink {
+                   color: #47eb1e;
+               }
+               
+               .btn-orange {
+                   background-color: #c92230;
+                   color: white;
+                   border: none;
+                   transition: 0.3s;
+                   text-align: center;
+               }
+               
+               .btn-orange:hover {
+                   background-color: #e6410091;
+               }
+               
+               .form-floating label {
+                   color: #555;
+               }
+               
+               .table {
+                   margin-top: 25px;
+                   overflow: hidden;
+               }
+               
+               .table-dark th {
+                   background-color: #ffffff;
+                   color: black;
+               }
+               
+               .alert {
+                   padding: 8px 10px;
+                   margin-top: 5px;
+               }
+               
+               .form-control.is-invalid {
+                   border-color: #dc3545;
+                   box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+               }
+               
+               .form-control.is-valid {
+                   border-color: #198754;
+                   box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.25);
+               }
+               
+               .section-line {
+                   border: none;
+                   border-top: 2px dotted #1f1e1e;
+                   width: 90%;
+                   margin: 30px auto;
+               }

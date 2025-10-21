@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmarker</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container py-4">
+        <h1 class="back"><span>Bookmarker</span></h1>
+        <hr class="section-line">
+
+        <h4 class="text-center mb-4">
+            <i class="fa-solid fa-bookmark me-2" style="color: #016d3b;"></i>
+            <span class="green">Bookmark</span>
+            <span class="orange">your</span>
+            <span class="blue">favorite</span>
+            <span class="pink">sites</span>
+            <i class="fa-solid fa-bookmark ms-2" style="color: #47eb1e;"></i>
+        </h4>
+
+        <div class="mb-3">
+            <label for="bName" class="form-label fw-bold">
+        <i class="fa-solid fa-floppy-disk me-2"></i> Site Name
+      </label>
+            <input type="text" id="bName" class="form-control" placeholder="Enter site name">
+            <div id="alertName" class="alert alert-danger mt-2 d-none">
+                Name must contain only letters (A–Z, a–z) and at least 3 characters
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label for="bUrl" class="form-label fw-bold">
+        <i class="fa-solid fa-link me-2"></i> Site URL
+      </label>
+            <input type="text" id="bUrl" class="form-control" placeholder="Enter website URL">
+            <div id="alertUrl" class="alert alert-danger mt-2 d-none">
+                Please enter a valid website URL
+            </div>
+        </div>
+
+        <div class="text-center mt-3">
+            <button type="button" id="addBtn" onclick="addBookmark()" class="btn btn-orange px-4">
+        Submit
+      </button>
+        </div>
+
+        <hr class="section-line">
+
+        <table class="table table-striped text-center align-middle mt-4">
+            <thead class="table-gray">
+                <tr>
+                    <th>Index</th>
+                    <th>Website Name</th>
+                    <th>Visit</th>
+                    <th>Delete</th>
+                </tr>
+            </thead>
+            <tbody id="tData"></tbody>
+        </table>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
